@@ -1,0 +1,4 @@
+interface:
+  display_name: "Preemptive Skill Selector"
+  short_description: "Orchestrate which skills lead, support, and hand off by phase"
+  default_prompt: "Use $preemptive-skill-selector to choose the minimum effective skill stack, decide which skill leads the current phase, set skill order, and re-check add/drop and handoff decisions at each checkpoint."

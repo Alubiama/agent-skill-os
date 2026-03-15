@@ -1,0 +1,5 @@
+interface:
+  display_name: "Validation Designer"
+  short_description: "Turn uncertainty into a small test"
+  default_prompt: "Use $validation-designer to turn the highest-impact uncertainty into the smallest useful validation step."
+

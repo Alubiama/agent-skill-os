@@ -1,0 +1,5 @@
+interface:
+  display_name: "Rollback Designer"
+  short_description: "Make risky moves reversible"
+  default_prompt: "Use $rollback-designer to define failure triggers, the safe fallback state, and the rollback path before this risky change."
+

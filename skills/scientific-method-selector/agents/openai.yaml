@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Method Selector"
+  short_description: "Route research work to the right evidence method"
+  default_prompt: "Use $scientific-method-selector to classify the research job, choose the right scientific-evidence method or method sequence, and explain why that route is the best fit."

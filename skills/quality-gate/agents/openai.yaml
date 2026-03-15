@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quality Gate"
+  short_description: "Judge whether an idea or plan deserves more work"
+  default_prompt: "Use $quality-gate to evaluate this idea, task, plan, solution, or skill, choose a verdict, and return the top concrete improvements or a do-not-invest call."

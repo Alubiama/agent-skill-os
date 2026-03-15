@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Method Selector"
+  short_description: "Route creative work to the right method"
+  default_prompt: "Use $creative-method-selector to classify the problem, choose the right creative method or method sequence, and explain why that route beats the alternatives."

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Counterintuition Probe"
+  short_description: "Stress-test the obvious answer"
+  default_prompt: "Use $counterintuition-probe to challenge the obvious answer, test counterintuitive alternatives, and see whether the common-sense move survives."
+

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Quality Gate"
+  short_description: "Audit whether a skill is worth keeping"
+  default_prompt: "Use $skill-quality-gate to audit this skill, score the important dimensions, choose a verdict, and return the top concrete revisions or a do-not-invest call."

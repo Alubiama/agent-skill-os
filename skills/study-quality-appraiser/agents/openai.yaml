@@ -1,0 +1,4 @@
+interface:
+  display_name: "Study Quality Appraiser"
+  short_description: "Assess how much trust a study deserves"
+  default_prompt: "Use $study-quality-appraiser to judge study type, evidence strength, major limitations, and applicability before drawing conclusions from scientific sources."

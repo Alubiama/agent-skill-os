@@ -1,0 +1,4 @@
+interface:
+  display_name: "JTBD"
+  short_description: "Reframe ideas around the real user job"
+  default_prompt: "Use $jtbd to turn the proposed solution into a clearer job to be done, switching forces, hiring criteria, and next framing step."

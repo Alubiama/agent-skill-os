@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence Synthesizer"
+  short_description: "Summarize what the overall evidence really supports"
+  default_prompt: "Use $evidence-synthesizer to summarize multiple scientific sources into a confidence-aware evidence picture, including conflicts, quality spread, and the most defensible conclusion."

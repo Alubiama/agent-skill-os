@@ -1,0 +1,4 @@
+interface:
+  display_name: "TRIZ"
+  short_description: "Resolve contradictions without shallow compromise"
+  default_prompt: "Use $triz to identify the contradiction, define the ideal final result, and generate inventive directions instead of defaulting to compromise."

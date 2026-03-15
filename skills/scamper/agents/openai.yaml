@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCAMPER"
+  short_description: "Generate practical variants from a real baseline"
+  default_prompt: "Use $scamper to transform the current baseline with the most relevant SCAMPER lenses and return the strongest distinct idea directions."

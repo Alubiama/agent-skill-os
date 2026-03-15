@@ -1,0 +1,4 @@
+interface:
+  display_name: "Signal vs Noise Detector"
+  short_description: "Keep the few inputs that matter"
+  default_prompt: "Use $signal-vs-noise-detector to separate the strongest signals from noise and identify what should drive the next decision."

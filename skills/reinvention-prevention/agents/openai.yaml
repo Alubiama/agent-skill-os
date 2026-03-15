@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reinvention Prevention"
+  short_description: "Force reuse-first decisions before building new"
+  default_prompt: "Use $reinvention-prevention to search existing solutions first and decide whether we should reuse, adapt, hold, or build something new."

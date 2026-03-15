@@ -1,0 +1,5 @@
+interface:
+  display_name: "Bottleneck Locator"
+  short_description: "Find the real constraint"
+  default_prompt: "Use $bottleneck-locator to identify the true bottleneck, separate it from symptoms, and suggest the smallest relief action."
+

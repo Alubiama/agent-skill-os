@@ -1,0 +1,4 @@
+interface:
+  display_name: "Systems Thinking"
+  short_description: "Find leverage points in connected problems"
+  default_prompt: "Use $systems-thinking to map the key dependencies, loops, bottlenecks, and second-order effects, then identify the highest-leverage intervention."

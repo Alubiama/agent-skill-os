@@ -1,0 +1,5 @@
+interface:
+  display_name: "Execution Slicer"
+  short_description: "Turn a big move into a small one"
+  default_prompt: "Use $execution-slicer to reduce this plan or idea to the smallest strong executable slice."
+

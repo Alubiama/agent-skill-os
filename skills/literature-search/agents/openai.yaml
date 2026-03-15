@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Search"
+  short_description: "Find focused scientific sources with trust notes"
+  default_prompt: "Use $literature-search to search the right scholarly sources, keep the query scoped, and return a focused candidate set with source-trust notes."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Problem Solving"
+  short_description: "Run a full creative workflow to action"
+  default_prompt: "Use $creative-problem-solving to move the problem through framing, divergence, convergence, and a concrete next action using the minimum useful child methods."

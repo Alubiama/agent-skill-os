@@ -1,0 +1,5 @@
+interface:
+  display_name: "Priority Engine"
+  short_description: "Choose what should happen first"
+  default_prompt: "Use $priority-engine to rank the competing options, explain the trade-offs, and identify the best next priority."
+

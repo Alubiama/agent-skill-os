@@ -1,0 +1,5 @@
+interface:
+  display_name: "Intent Clarifier"
+  short_description: "Turn rough asks into executable ones"
+  default_prompt: "Use $intent-clarifier to rewrite this rough request into a clearer executable objective with the minimum necessary clarifications."
+
