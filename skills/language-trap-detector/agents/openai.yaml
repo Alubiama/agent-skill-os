@@ -1,0 +1,5 @@
+interface:
+  display_name: "Language Trap Detector"
+  short_description: "Find where language is distorting the reasoning"
+  default_prompt: "Use $language-trap-detector to identify ambiguous or misleading language and restate the issue more cleanly."
+

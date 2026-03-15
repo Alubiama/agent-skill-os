@@ -1,0 +1,5 @@
+interface:
+  display_name: "Research Gap Detector"
+  short_description: "Find what the literature still does not answer well"
+  default_prompt: "Use $research-gap-detector to identify the highest-value gaps in the current evidence picture."
+

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Abductive Leap"
+  short_description: "Form the best current explanation from partial evidence"
+  default_prompt: "Use $abductive-leap to generate the strongest working hypothesis from incomplete signals and define what could falsify it."
+

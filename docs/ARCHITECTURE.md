@@ -58,6 +58,7 @@ Purpose:
 Primary skills:
 
 - `evidence-gap-detector`
+- `assumption-auditor`
 - `validation-designer`
 - `bottleneck-locator`
 - `execution-slicer`
@@ -67,13 +68,43 @@ Primary skills:
 - `counterintuition-probe`
 - `signal-vs-noise-detector`
 
-### 4. Scientific Evidence
+### 4. Risk and Guardrails
+
+Purpose:
+
+- anticipate likely failure paths
+- convert risks into explicit boundaries
+- watch the system after change
+
+Primary skills:
+
+- `failure-mode-scanner`
+- `guardrail-designer`
+- `post-change-monitor-planner`
+
+### 5. Synthesis and Compression
+
+Purpose:
+
+- collapse clutter into a few distinct routes
+- extract reusable patterns
+- compress long reasoning into handoff-safe form
+
+Primary skills:
+
+- `option-compressor`
+- `pattern-synthesizer`
+- `decision-memo-builder`
+
+### 6. Scientific Evidence
 
 Purpose:
 
 - search research
 - assess study quality
 - synthesize evidence conservatively
+- test claims against the evidence base
+- identify explicit research gaps
 
 Primary skills:
 
@@ -81,6 +112,22 @@ Primary skills:
 - `literature-search`
 - `study-quality-appraiser`
 - `evidence-synthesizer`
+- `claim-vs-evidence-checker`
+- `research-gap-detector`
+
+### 7. Philosophical Cognition
+
+Purpose:
+
+- form best-current explanations from partial signals
+- detect language-driven false clarity
+- notice when repeated signals become decision-relevant patterns
+
+Primary skills:
+
+- `abductive-leap`
+- `language-trap-detector`
+- `emergent-pattern-detector`
 
 ## Handoff Philosophy
 
@@ -92,6 +139,9 @@ Examples:
 - `creative-method-selector` should hand off once the route is chosen.
 - `validation-designer` should hand off once the smallest useful test is clear.
 - `study-quality-appraiser` should hand off once evidence quality is explicit enough for synthesis.
+- `failure-mode-scanner` should hand off once realistic failure paths are explicit enough to design guardrails.
+- `option-compressor` should hand off once the option space becomes decision-sized.
+- `abductive-leap` should hand off once a working hypothesis is clear enough to test.
 
 ## Why This Is Not One Skill
 

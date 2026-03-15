@@ -1,0 +1,4 @@
+interface:
+  display_name: "Emergent Pattern Detector"
+  short_description: "Detect when repeated signals become a real pattern"
+  default_prompt: "Use $emergent-pattern-detector to assess whether repeated signals are converging into a decision-relevant pattern."

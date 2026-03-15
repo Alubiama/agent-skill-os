@@ -1,0 +1,5 @@
+interface:
+  display_name: "Option Compressor"
+  short_description: "Compress many options into a few distinct paths"
+  default_prompt: "Use $option-compressor to collapse overlapping options into a few genuinely distinct decision-ready paths."
+

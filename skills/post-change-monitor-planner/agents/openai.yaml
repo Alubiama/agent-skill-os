@@ -1,0 +1,5 @@
+interface:
+  display_name: "Post-Change Monitor Planner"
+  short_description: "Plan what to monitor after a change"
+  default_prompt: "Use $post-change-monitor-planner to define a small, actionable monitoring plan for the change that is about to go live."
+

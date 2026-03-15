@@ -1,0 +1,5 @@
+interface:
+  display_name: "Pattern Synthesizer"
+  short_description: "Extract reusable patterns from repeated cases"
+  default_prompt: "Use $pattern-synthesizer to identify the stable pattern underneath the current examples or signals."
+

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Assumption Auditor"
+  short_description: "Expose the assumptions carrying a proposal"
+  default_prompt: "Use $assumption-auditor to surface and rank the assumptions behind the current idea, plan, or solution."
+

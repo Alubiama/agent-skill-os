@@ -1,0 +1,5 @@
+interface:
+  display_name: "Claim vs Evidence Checker"
+  short_description: "Check whether a claim is stronger than its evidence"
+  default_prompt: "Use $claim-vs-evidence-checker to compare the exact claim against the available evidence and rewrite it conservatively if needed."
+

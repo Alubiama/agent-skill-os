@@ -1,0 +1,5 @@
+interface:
+  display_name: "Failure Mode Scanner"
+  short_description: "Find the likely ways a plan could fail"
+  default_prompt: "Use $failure-mode-scanner to identify the most plausible and damaging failure modes before execution."
+

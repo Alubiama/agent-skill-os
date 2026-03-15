@@ -1,0 +1,5 @@
+interface:
+  display_name: "Decision Memo Builder"
+  short_description: "Compress a long thread into a usable decision memo"
+  default_prompt: "Use $decision-memo-builder to turn the current reasoning into a concise decision memo with rationale, trade-offs, risks, and next action."
+

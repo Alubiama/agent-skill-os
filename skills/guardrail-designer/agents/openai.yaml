@@ -1,0 +1,5 @@
+interface:
+  display_name: "Guardrail Designer"
+  short_description: "Turn risk into explicit operating limits"
+  default_prompt: "Use $guardrail-designer to define practical guardrails, stop triggers, and fallback conditions for the current plan."
+

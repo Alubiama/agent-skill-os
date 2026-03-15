@@ -32,6 +32,7 @@
 | Skill | Status | Role |
 |---|---|---|
 | `evidence-gap-detector` | Core | Identify decision-relevant unknowns |
+| `assumption-auditor` | Stable-ish | Surface and rank the assumptions carrying a proposal |
 | `validation-designer` | Core | Design the smallest useful test |
 | `bottleneck-locator` | Core | Find the active constraint |
 | `execution-slicer` | Core | Shrink large moves into executable first slices |
@@ -41,6 +42,22 @@
 | `counterintuition-probe` | Stable-ish | Stress obvious answers with guided counter-explanations |
 | `signal-vs-noise-detector` | Experimental | Filter clutter into primary and secondary signals |
 
+## Risk and Guardrails
+
+| Skill | Status | Role |
+|---|---|---|
+| `failure-mode-scanner` | Stable-ish | Identify the most plausible and damaging failure paths |
+| `guardrail-designer` | Stable-ish | Convert risk into explicit operating limits |
+| `post-change-monitor-planner` | Stable-ish | Define what to watch after a change goes live |
+
+## Synthesis and Compression
+
+| Skill | Status | Role |
+|---|---|---|
+| `option-compressor` | Stable-ish | Collapse many options into a few distinct paths |
+| `pattern-synthesizer` | Stable-ish | Extract reusable patterns from repeated cases |
+| `decision-memo-builder` | Stable-ish | Compress long reasoning into a concise decision memo |
+
 ## Scientific Evidence
 
 | Skill | Status | Role |
@@ -49,6 +66,16 @@
 | `literature-search` | Core | Search scholarly sources with trust notes |
 | `study-quality-appraiser` | Core | Judge how much trust a study deserves |
 | `evidence-synthesizer` | Core | Summarize what the overall evidence supports |
+| `claim-vs-evidence-checker` | Stable-ish | Check whether a claim is stronger than its evidence |
+| `research-gap-detector` | Stable-ish | Identify what the literature still does not answer well |
+
+## Philosophical Cognition
+
+| Skill | Status | Role |
+|---|---|---|
+| `abductive-leap` | Experimental | Form the best current explanation from partial signals |
+| `language-trap-detector` | Stable-ish | Find where wording distorts the reasoning |
+| `emergent-pattern-detector` | Experimental | Detect when repeated signals become a real pattern |
 
 ## Merge Watch
 

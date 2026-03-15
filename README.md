@@ -19,7 +19,7 @@ Instead of treating every request as a flat prompt, this stack models work as a 
 2. prevent wasteful reinvention
 3. choose the minimum useful skill route
 4. evaluate whether the current direction deserves more effort
-5. branch into specialized families for creativity, execution, or scientific evidence
+5. branch into specialized families for creativity, execution, risk, synthesis, scientific evidence, or cognition
 
 The result is closer to an operating system for agent reasoning than a loose collection of isolated skills.
 
@@ -54,6 +54,7 @@ The result is closer to an operating system for agent reasoning than a loose col
 ### Execution Grounding
 
 - `evidence-gap-detector`
+- `assumption-auditor`
 - `validation-designer`
 - `bottleneck-locator`
 - `execution-slicer`
@@ -63,12 +64,32 @@ The result is closer to an operating system for agent reasoning than a loose col
 - `counterintuition-probe`
 - `signal-vs-noise-detector`
 
+### Risk and Guardrails
+
+- `failure-mode-scanner`
+- `guardrail-designer`
+- `post-change-monitor-planner`
+
+### Synthesis and Compression
+
+- `option-compressor`
+- `pattern-synthesizer`
+- `decision-memo-builder`
+
 ### Scientific Evidence
 
 - `scientific-method-selector`
 - `literature-search`
 - `study-quality-appraiser`
 - `evidence-synthesizer`
+- `claim-vs-evidence-checker`
+- `research-gap-detector`
+
+### Philosophical Cognition
+
+- `abductive-leap`
+- `language-trap-detector`
+- `emergent-pattern-detector`
 
 ## Architecture Snapshot
 
@@ -169,7 +190,7 @@ Near-term focus:
 - stronger scenario docs
 - possible additions for research-gap analysis and claim-vs-evidence checking
 
-See [Architecture](docs/ARCHITECTURE.md), [Skill Catalog](docs/SKILL-CATALOG.md), and [Scenarios](docs/SCENARIOS.md).
+See [Architecture](docs/ARCHITECTURE.md), [Skill Catalog](docs/SKILL-CATALOG.md), [Scenarios](docs/SCENARIOS.md), and [Roadmap](docs/ROADMAP.md).
 
 ## License
 
