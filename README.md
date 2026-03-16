@@ -1,4 +1,4 @@
-# Agent Skill OS: Skills 3000
+# Awesome Cognitive Skills
 
 > A public-alpha skill stack for running idea refinement, anti-reinvention checks, creative routing, execution grounding, and scientific evidence workflows inside agent-driven chats.
 
@@ -11,7 +11,7 @@
 
 ## What This Is
 
-`Agent Skill OS`, internally nicknamed `Skills 3000`, is a curated bundle of interoperating skills designed to make agent work more disciplined, evidence-aware, and phase-aware.
+`Awesome Cognitive Skills` is a curated bundle of interoperating skills designed to make agent work more disciplined, evidence-aware, and phase-aware.
 
 Instead of treating every request as a flat prompt, this stack models work as a sequence of gates and handoffs:
 
@@ -21,7 +21,7 @@ Instead of treating every request as a flat prompt, this stack models work as a 
 4. evaluate whether the current direction deserves more effort
 5. branch into specialized families for creativity, execution, risk, synthesis, scientific evidence, or cognition
 
-The result is closer to an operating system for agent reasoning than a loose collection of isolated skills.
+The result is closer to a cognitive skill operating system for agent reasoning than a loose collection of isolated skills.
 
 ## Design Principles
 
@@ -157,7 +157,7 @@ It is also preprint-aware by design. `arXiv` and similar sources are treated as 
 ## Repository Layout
 
 ```text
-agent-skill-os/
+awesome-cognitive-skills/
   skills/
   docs/
   README.md
