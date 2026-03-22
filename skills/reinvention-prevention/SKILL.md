@@ -50,12 +50,32 @@ Do not run this skill repeatedly for:
 ## Reuse-First Workflow
 
 1. Define the real job-to-be-done in one sentence.
-2. Search for existing coverage in this order:
-   - current local skills
+2. Search for existing coverage — ALL layers are MANDATORY, not optional:
+
+   **Layer A — Local (always first):**
+   - current local skills (cognitive-skills, awesome-skills, codex skills)
    - current repo/workspace code
+   - user's other projects (X:\projects\*)
    - existing dependencies and platform features
+
+   **Layer B — Ecosystem (always check):**
+   - package registries: PyPI, npm, crates.io, NuGet (depending on stack)
+   - GitHub: search for existing repos/tools solving the same problem
+   - Stack Overflow / discussions: has someone solved this before?
+
+   **Layer C — Knowledge (always check for non-trivial ideas):**
+   - web search (Google/Bing) with at least 2 different phrasings
+   - academic papers: Google Scholar, arxiv, ResearchGate
    - official standards or primary-source documentation
-   - external prior art only if needed
+   - patent databases (for hardware/algorithm ideas)
+
+   **Layer D — Domain-specific (when relevant):**
+   - HuggingFace (ML/AI tasks)
+   - API registries, MCP registries
+   - industry-specific tools and platforms
+
+   **Minimum search requirement:** at least Layer A + Layer B + one search from Layer C.
+   "External prior art only if needed" is BANNED — external search is always needed.
 3. Build a short candidate set and discard superficial matches.
 4. Compare candidates against the actual need, not the initial idea.
 5. Classify the decision:
